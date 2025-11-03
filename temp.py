@@ -22,3 +22,7 @@ with open('temp.txt', 'r') as f:
     data5 = f.readline()
     print(len(data5))
 
+''' 
+This is added for a change.
+Another line added.
+'''

@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sample I-20 (Educational Only) — NOT A VALID DOCUMENT</title>
+  <style>
+    :root{
+      --paper-bg: #fbfbfb;
+      --card-bg: #ffffff;
+      --muted: #555;
+      --accent: #0b67b2;
+      --danger: #b22222;
+      --pad: 18px;
+      --radius: 8px;
+      font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    body{
+      margin: 24px;
+      background: linear-gradient(180deg,#eef3fb 0%, #fbfbfb 100%);
+      color: #111;
+      -webkit-font-smoothing:antialiased;
+    }
+    .paper {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--paper-bg);
+      padding: 28px;
+      border-radius: 12px;
+      box-shadow: 0 8px 30px rgba(15,30,50,0.08);
+      position: relative;
+    }
+    .header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom: 18px;
+    }
+    .school-title{
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+    .logo{
+      width:76px;
+      height:76px;
+      background:linear-gradient(135deg,#0b67b2,#2fb1ff);
+      border-radius:10px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:700;
+      font-size:18px;
+    }
+    h1{
+      font-size:18px;
+      margin:0;
+    }
+    .subtitle{ color:var(--muted); font-size:13px; margin-top:4px; }
+    .watermark{
+      position:absolute;
+      left:50%;
+      top:50%;
+      transform:translate(-50%,-50%) rotate(-28deg);
+      font-size:48px;
+      color: rgba(200,0,0,0.08);
+      letter-spacing:6px;
+      pointer-events:none;
+      user-select:none;
+      font-weight:800;
+    }
+    .danger-note{
+      background:#fff6f6;
+      border:1px solid rgba(178,34,34,0.12);
+      color:var(--danger);
+      padding:10px 12px;
+      border-radius:8px;
+      font-size:13px;
+      margin-bottom:14px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+    .card{
+      background:var(--card-bg);
+      padding:var(--pad);
+      border-radius:var(--radius);
+      border:1px solid rgba(16,24,40,0.04);
+    }
+    .field{
+      display:flex;
+      gap:12px;
+      margin-bottom:10px;
+      align-items:flex-start;
+    }
+    .label{
+      min-width:160px;
+      color:var(--muted);
+      font-size:13px;
+    }
+    .value{
+      font-weight:600;
+      font-size:14px;
+    }
+    .full-row{ grid-column: 1 / -1; }
+    .section-title{ font-size:13px; color:var(--accent); margin-bottom:8px; font-weight:700;}
+    .footer{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-top:18px;
+      gap:12px;
+    }
+    .signature{
+      border-top:1px dashed rgba(0,0,0,0.08);
+      padding-top:8px;
+      font-size:13px;
+      color:var(--muted);
+      width:260px;
+    }
+    .notes{ font-size:13px; color:var(--muted); line-height:1.4; }
+    @media (max-width:720px){
+      .grid{ grid-template-columns: 1fr; }
+      .label{ min-width:120px; font-size:12px; }
+    }
+    /* visual cue that this is only a sample */
+    .sample-badge{
+      background: #ffdede;
+      color: #8b0000;
+      border-radius: 999px;
+      padding:6px 10px;
+      font-weight:700;
+      font-size:13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="paper" role="main" aria-label="Educational sample I-20 mockup">
+    <div class="watermark">SAMPLE — NOT VALID</div>
+
+    <div class="header">
+      <div class="school-title">
+        <div class="logo" aria-hidden="true">UNI</div>
+        <div>
+          <h1>Sample University — Office of International Students</h1>
+          <div class="subtitle">Educational mockup for learning / design only</div>
+        </div>
+      </div>
+
+      <div style="text-align:right">
+        <div class="sample-badge">EDUCATIONAL SAMPLE</div>
+        <div style="font-size:12px; color:var(--muted); margin-top:6px;">Document type: I-20 (example only)</div>
+      </div>
+    </div>
+
+    <div class="danger-note" role="note">
+      This is an illustrative mockup intended for design and educational purposes only. <strong>It is not an official, valid, or legal document.</strong> Do not attempt to use this as an immigration form.
+    </div>
+
+    <div class="grid">
+      <!-- Student information -->
+      <div class="card">
+        <div class="section-title">Student Information</div>
+
+        <div class="field">
+          <div class="label">Student full name</div>
+          <div class="value">[FAMILY NAME, GIVEN NAME MIDDLE]</div>
+        </div>
+
+        <div class="field">
+          <div class="label">Date of birth</div>
+          <div class="value">YYYY-MM-DD</div>
+        </div>
+
+        <div class="field">
+          <div class="label">Country of birth / Citizenship</div>
+          <div class="value">[Country]</div>
+        </div>
+
+        <div class="field">
+          <div class="label">Student email</div>
+          <div class="value">student@example.edu</div>
+        </div>
+
+        <div class="field">
+          <div class="label">U.S. address (if known)</div>
+          <div class="value">[Street, City, State, ZIP]</div>
+        </div>
+      </div>
+
+      <!-- School information -->
+      <div class="card">
+        <div class="section-title">School Information (Sample)</div>
+
+        <div class="field">
+          <div class="label">School name</div>
+          <div class="value">Sample University — International Center</div>
+        </div>
+
+        <div class="field">
+          <div class="label">School code (SEVP)</div>
+          <div class="value">[SAMPLE CODE]</div>
+        </div>
+
+        <div class="field">
+          <div class="label">School address</div>
+          <div class="value">123 College Ave, Sample City, State</div>
+        </div>
+
+        <div class="field">
+          <div class="label">Designated school official (DSO)</div>
+          <div class="value">Jane D. Admin</div>
+        </div>
+
+        <div class="field">
+          <div class="label">DSO contact</div>
+          <div class="value">dso@sample.edu | +1 (555) 555-0123</div>
+        </div>
+      </div>
+
+      <!-- Program and enrollment -->
+      <div class="card full-row">
+        <div class="section-title">Program & Enrollment (Sample)</div>
+
+        <div class="field">
+          <div class="label">Program of study</div>
+          <div class="value">Master of Science in Computer Science</div>
+        </div>
+
+        <div class="field">
+          <div class="label">Level</div>
+          <div class="value">Graduate (F-1)</div>
+        </div>
+
+        <div class="field">
+          <div class="label">Program start date</div>
+          <div class="value">YYYY-MM-DD</div>
+        </div>
+
+        <div class="field">
+          <div class="label">Program end date (expected)</div>
+          <div class="value">YYYY-MM-DD</div>
+        </div>
+
+        <div class="field">
+          <div class="label">Current enrollment status</div>
+          <div class="value">Full-time</div>
+        </div>
+      </div>
+
+      <!-- Financial information -->
+      <div class="card">
+        <div class="section-title">Financial Information (Sample)</div>
+
+        <div class="field">
+          <div class="label">Estimated total cost (1st year)</div>
+          <div class="value">$[AMOUNT]</div>
+        </div>
+
+        <div class="field">
+          <div class="label">Funds certified / source</div>
+          <div class="value">Bank statement / Sponsor letter (sample)</div>
+        </div>
+
+        <div class="field">
+          <div class="label">Sponsor name (if any)</div>
+          <div class="value">[Name of Sponsor]</div>
+        </div>
+
+        <div class="field">
+          <div class="label">Remarks</div>
+          <div class="value">[Any financial notes — design only]</div>
+        </div>
+      </div>
+
+      <!-- Administrative / remarks -->
+      <div class="card">
+        <div class="section-title">Administrative (Sample)</div>
+
+        <div class="field">
+          <div class="label">I-20 issue date</div>
+          <div class="value">YYYY-MM-DD</div>
+        </div>
+
+        <div class="field">
+          <div class="label">Program start / end</div>
+          <div class="value">YYYY-MM-DD — YYYY-MM-DD</div>
+        </div>
+
+        <div class="field">
+          <div class="label">SEVIS ID</div>
+          <div class="value">[SAMPLE -- NOT VALID]</div>
+        </div>
+
+        <div class="field">
+          <div class="label">Travel signature (DSO)</div>
+          <div class="value">[DSO signature — sample placeholder]</div>
+        </div>
+      </div>
+
+      <!-- Notes / disclaimers -->
+      <div class="card full-row">
+        <div class="section-title">Important Educational Notes</div>
+        <div class="notes">
+          • This page is an educational mockup and should never be used as an official immigration document.<br>
+          • Official I-20 forms are issued only by SEVP-certified schools through their designated school officials (DSOs).<br>
+          • To obtain an actual I-20 you must be admitted to an accredited school and follow the school's official admission & immigration process.<br>
+          • For official information consult the U.S. Department of Homeland Security / SEVP webpages or your intended school's International Student Office.
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="signature">
+        <div style="font-weight:700;">Design mockup</div>
+        <div style="font-size:12px; color:var(--muted);">Sample University — Example DSO</div>
+      </div>
+
+      <div style="text-align:right">
+        <div style="font-size:13px; color:var(--muted);">Created for design / teaching only</div>
+        <div style="font-size:12px; color:var(--muted); margin-top:6px;">DO NOT USE AS OFFICIAL FORM</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
